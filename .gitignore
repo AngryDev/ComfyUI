@@ -1,10 +1,27 @@
+# Python
 __pycache__/
 *.py[cod]
+*.pyo
+*.pyd
+*.pyc
+
+# Entornos virtuales
+venv/
+.venv/
+.venv-wsl/
+ENV/
+env/
+
+# Configuración local
+*.python-version
+
+# Salidas y entradas
 /output/
 /input/
 !/input/example.png
 /models/
 /temp/
+<<<<<<< HEAD
 /custom_nodes/
 !custom_nodes/example_node.py.example
 extra_model_paths.yaml
@@ -20,7 +37,30 @@ venv*/
 /user/
 *.log
 web_custom_versions/
+
+# Custom nodes
+/custom_nodes/
+!custom_nodes/example_node.py.example
+
+# Config extra
+extra_model_paths.yaml
+
+# IDEs y editores
+/.vs
+.vscode/
+.idea/
 .DS_Store
+<<<<<<< HEAD
 filtered-openapi.yaml
 uv.lock
 .comfy_environment
+=======
+
+# Web extensions
+/web/extensions/*
+!/web/extensions/logging.js.example
+!/web/extensions/core/
+
+# Tests
+/tests-ui/data/object_info.json
+>>>>>>> 2f96f8d3 (Actualizar .gitignore para ignorar venv y salidas)
