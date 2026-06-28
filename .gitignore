@@ -21,7 +21,6 @@ env/
 !/input/example.png
 /models/
 /temp/
-<<<<<<< HEAD
 /custom_nodes/
 !custom_nodes/example_node.py.example
 extra_model_paths.yaml
@@ -40,7 +39,6 @@ web_custom_versions/
 
 # Custom nodes
 /custom_nodes/
-!custom_nodes/example_node.py.example
 
 # Config extra
 extra_model_paths.yaml
@@ -50,11 +48,9 @@ extra_model_paths.yaml
 .vscode/
 .idea/
 .DS_Store
-<<<<<<< HEAD
 filtered-openapi.yaml
 uv.lock
 .comfy_environment
-=======
 
 # Web extensions
 /web/extensions/*
@@ -63,4 +59,8 @@ uv.lock
 
 # Tests
 /tests-ui/data/object_info.json
->>>>>>> 2f96f8d3 (Actualizar .gitignore para ignorar venv y salidas)
+
+F5-TTS/
+styles/
+test.py
+textout/
